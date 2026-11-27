@@ -1,6 +1,8 @@
 import diagram
 from data import create_data
 from data import some_values
+from data import gamer_speltid
+from data import extrema_gamers
 
 data_list = some_values()
 
