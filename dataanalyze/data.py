@@ -13,7 +13,9 @@ def only_fives():
     return data
 
 def gamer_speltid(antal=100, min_timmar=0, max_timmar=25):
-    return np.random.randint(min_timmar, max_timmar + 1, size=antal)
+    data = np.random.randint(min_timmar, max_timmar + 1, size=antal)
+    return data
 
 def extrema_gamers(antal=5, min_timmar=60, max_timmar=80):
-    return np.random.randint(min_timmar, max_timmar + 1, size=antal)
+    data = np.random.randint(min_timmar, max_timmar + 1, size=antal)
+    return data
