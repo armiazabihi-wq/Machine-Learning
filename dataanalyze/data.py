@@ -9,7 +9,7 @@ def some_values():
     return data
 
 def only_fives():
-    data = np.random.uniform()
+    data = np.random.uniform( 5, 5, 5, 5, 5)
     return data
 
 def gamer_speltid(antal=100, min_timmar=0, max_timmar=25):
