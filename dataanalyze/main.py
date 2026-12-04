@@ -16,12 +16,19 @@ def print_statistics(rubrik, data_array):
         return mean_val, median_val
 
 gamer_data = gamer_speltid()
-print("")
+print("mängden värde i datan:", len(gamer_data))
+print("De första 10 värdrena:", gamer_data[:10])
 
-data_list = some_values()
+mean_1, median_1 = print_statistics("Data normal spelare", gamer_data)
+diagram.shows_histogram(gamer_data, title= "speltid varje vecka (100 players, 0-25h)")
 
-print("Hur många värden som finns i res" , len(data_list))
-print("Första tio värdena:", data_list[:10]) 
+extreme_spelare = extrema_gamers()
+gamer_data_extreme = np.concatenate((gamer_data, extreme_spelare))
 
-diagram.shows_histogram(data_list)
+mean_2, median_2 = print_statistics("med 5 extreme players", gamer_data_extreme)
+diagram.shows_histogram(gamer_data_extreme, title = "speltid samt 5 extremaspelare (60-80 H)")
+
+print("\n jämför förre samt efter extremavärden")
+print(f"skillnad i medlvärde: +{mean_2 - mean_1:.2f} timmmar")
+print(f"skilnda i median: +{median_2 - median_1:.2f} timar")
 
