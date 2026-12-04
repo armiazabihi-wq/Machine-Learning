@@ -28,3 +28,22 @@ Det diagramfunktionen kan göra är att rita/visa up vilken datamängd som helst
 
 10. Vad är skillnaden mellan att returnera data och att skriva ut data med print()?
 Det returnera gör är att den skickar tillbaka exakta datavärdet som den har i minnet så att den programmen som finns ska kunna använda den och även spara den medans det print() gör är att skriva ut texten som ska visas i terminaeln för mig utan att behöva spara något.
+
+11. Vad blev mean, median och mode före respektive efter att du lade till de extrema värdena?
+förre:
+mean (medelvärdet) värdet blev 11.95 timmar
+Medianen blev 11.00 timmar
+mode (typvärdet) blev [11] timnmar
+
+efter:
+mean blec runt cirka 14.80 timmar (någonstans runt där) eftersom timmarna ökade med +3 timmar cirka.
+medianen blev runt cirka 12.00 timmar (ökade med 1 timma)
+mode (tyvärdet) blev 11 timmar (helt oförändrat)
+
+12. Vilket av de tre måtten förändrades mest? Varför?
+
+
+13. Kan du beskriva en ”typisk spelare” med bara ett medelvärde? Motivera med ditt histogram.
+
+
+14. Vad händer med typvärdet om många olika speltider förekommer lika ofta?
