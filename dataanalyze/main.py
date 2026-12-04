@@ -13,7 +13,7 @@ def print_statistics(rubrik, data_array):
         print(f"Typvärde (Mode):   {modes} timmarr")
     else:
         print("typvärde (mode): ingen tydlig typvärde (all värde unika)")
-        return mean_val, median_val
+    return mean_val, median_val
 
 gamer_data = gamer_speltid()
 print("mängden värde i datan:", len(gamer_data))
