@@ -57,3 +57,12 @@ diagram.show_scatter(pizza_ind, scores_ind, "pizza vs score (de e eoberoende)", 
 
 pizza_rel, scores_rel = get_related_pizza()
 diagram.show_scatter(pizza_rel, scores_rel, "pizza vs score (de e i samband)", "antal pizzaslices", "scores",)
+
+bred_data, smal_data = get_same_mean_different_spread()
+m_bred, med_bred, std_bred, _ = analyze_percentiles_and_spread(bred_data)
+m_smal, med_smal, std_smal, _ = analyze_percentiles_and_spread(smal_data)
+print(f"\nfördjupning bred mean: {m_bred:.2f}, median: {med_bred:.2f}, std:"f"{std_bred:.2f}")
+print(f"\nfördjupning smal mean: {m_smal:.2f}, median: {med_smal:.2f}, std:"f"{std_smal:.2f}")
+
+diagram.shows_histogram(bred_data, title = "fördjupning: bred spridning", xlabel = "värde")
+diagram.shows_histogram(smal_data, title = "fördjupning: smal spridning", xlabel = "värde")
