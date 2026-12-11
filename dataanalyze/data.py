@@ -23,3 +23,7 @@ def extrema_gamers(antal=5, min_timmar=60, max_timmar=80):
 def get_waiting_times_queue(mean_wait, std_wait, antal = 200):
     waiting_times = np.random.normal(mean_wait, std_wait, antal)
     return np.clip(waiting_times, 0, None)
+
+def get_spedrun_times(mean_time = 120, std_time = 15, antal = 1000):
+    times = np.random.normal(mean_time, std_time, antal)
+    return np.clip(times, 0, None)
