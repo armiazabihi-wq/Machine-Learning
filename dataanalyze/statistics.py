@@ -27,5 +27,5 @@ def analyze_percentiles_and_spread(data, percentiles = (10, 25, 50, 75, 95)):
     mean_val = float(np.mean(data))
     median_val = float(np.median(data))
     std_val = float(np.std(data))
-    pct_val = np.percentiles(data, percentiles)
+    pct_val = np.percentile(data, percentiles)
     return mean_val, median_val, std_val, pct_val
