@@ -5,7 +5,8 @@ def shows_histogram(data, title = "uppdelning av speltid", xlabel = "timmar per 
     plt.title(title)
     plt.xlabel(xlabel)
     plt.ylabel("Antal")
-    plt.show()
+    plt.show(block = False)
+    plt.pause(0.1)
 
 def show_scatter(x, y, title, xlabel, ylabel):
     plt.title(title)
