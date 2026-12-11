@@ -32,3 +32,13 @@ print("\n jämför förre samt efter extremavärden")
 print(f"skillnad i medlvärde: +{mean_2 - mean_1:.2f} timmmar")
 print(f"skilnda i median: +{median_2 - median_1:.2f} timar")
 
+
+kö_1 = get_waiting_times_queue(20, 2, 200)
+kö_2 = get_waiting_times_queue(20, 2, 200)
+
+diagram.shows_histogram(kö_1, title = "kö 1 (low spridning)", xlabel = "vänttid (min)")
+diagram.shows_histogram(kö_2, title = "Kö 2 (hög spridning)", xlabel = "Väntedtid (min)")
+
+mean_1, med_1, std_1, _ = analyze_percentiles_and_spread(kö_1)
+mean_2, med_2, std_1, _ = analyze_percentiles_and_spread(kö_2)
+print
