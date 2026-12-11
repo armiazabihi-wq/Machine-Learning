@@ -1,7 +1,7 @@
 import numpy as np
 import diagram
-from data import extrema_gamers, gamer_speltid
-from statistics import analyze_gamers
+from data import extrema_gamers, gamer_speltid, get_waiting_times_queue
+from statistics import analyze_gamers, analyze_percentiles_and_spread
 
 def print_statistics(rubrik, data_array):
     mean_val, modes, median_val = analyze_gamers(data_array)
@@ -34,11 +34,13 @@ print(f"skilnda i median: +{median_2 - median_1:.2f} timar")
 
 
 kö_1 = get_waiting_times_queue(20, 2, 200)
-kö_2 = get_waiting_times_queue(20, 2, 200)
+kö_2 = get_waiting_times_queue(20, 9, 200)
 
 diagram.shows_histogram(kö_1, title = "kö 1 (low spridning)", xlabel = "vänttid (min)")
 diagram.shows_histogram(kö_2, title = "Kö 2 (hög spridning)", xlabel = "Väntedtid (min)")
 
 mean_1, med_1, std_1, _ = analyze_percentiles_and_spread(kö_1)
-mean_2, med_2, std_1, _ = analyze_percentiles_and_spread(kö_2)
-print
+mean_2, med_2, std_2, _ = analyze_percentiles_and_spread(kö_2)
+
+print(f"\nkö 1 mean: {mean_1:.2f}, median: {med_1:.2f}, std: {std_1:.2f}")
+print(f"\nkö 2 mean: {mean_2:.2f}, median: {median_2:.2f}, std: {std_2:.2f}")
