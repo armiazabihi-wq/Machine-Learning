@@ -50,3 +50,10 @@ print(f"\nkö 2 mean: {mean_2:.2f}, median: {median_2:.2f}, std: {std_2:.2f}")
 speedrun = get_spedrun_times(mean_time = 120, std_time = 15, antal = 1000)
 _, _, _, pct = analyze_percentiles_and_spread(speedrun)
 print("\nSpeedrun percentile (10, 25, 50, 75, 90): "f"{[round(float(x), 2) for x in pct]}")
+
+
+pizza_ind, scores_ind = get_independtly_pizza()
+diagram.show_scatter(pizza_ind, scores_ind, "pizza vs score (de e eoberoende)", "antal pizza slices", "score",)
+
+pizza_rel, scores_rel = get_related_pizza()
+diagram.show_scatter(pizza_rel, scores_rel, "pizza vs score (de e i samband)", "antal pizzaslices", "scores",)
