@@ -23,7 +23,7 @@ def analyze_gamers(data):
 
     return mean_val, modes, median_val
 
-def analyze_percentiles_and_spread(data, percentiles = (10, 25, 50, 75, 95)):
+def analyze_percentiles_and_spread(data, percentiles = (10, 25, 50, 75, 90)):
     mean_val = float(np.mean(data))
     median_val = float(np.median(data))
     std_val = float(np.std(data))

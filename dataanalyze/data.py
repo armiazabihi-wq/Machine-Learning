@@ -32,7 +32,7 @@ def get_related_pizza(antal = 100, noise_std = 8):
     return pizza, np.clip(scores, 0, 100)
 
 def get_same_mean_different_spread(antal = 500):
-    bred = np.random.normal(10, 90, antal)
+    bred = np.random.normal(50, 25, antal)
     smal = np.random.normal(50, 4, antal)
     return bred, smal
 
