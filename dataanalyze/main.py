@@ -1,6 +1,6 @@
 import numpy as np
 import diagram
-from data import extrema_gamers, gamer_speltid, get_waiting_times_queue
+from data import extrema_gamers, gamer_speltid, get_waiting_times_queue, get_independtly_pizza, get_related_pizza, get_spedrun_times, get_same_mean_different_spread
 from statistics import analyze_gamers, analyze_percentiles_and_spread
 
 def print_statistics(rubrik, data_array):
@@ -44,3 +44,4 @@ mean_2, med_2, std_2, _ = analyze_percentiles_and_spread(kö_2)
 
 print(f"\nkö 1 mean: {mean_1:.2f}, median: {med_1:.2f}, std: {std_1:.2f}")
 print(f"\nkö 2 mean: {mean_2:.2f}, median: {median_2:.2f}, std: {std_2:.2f}")
+
