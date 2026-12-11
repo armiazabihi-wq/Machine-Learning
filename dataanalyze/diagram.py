@@ -12,4 +12,4 @@ def show_scatter(x, y, title, xlabel, ylabel):
     plt.xlabel(xlabel)
     plt.ylabel(ylabel)
     plt.scatter(x, y)
-    plt.show
+    plt.show()
