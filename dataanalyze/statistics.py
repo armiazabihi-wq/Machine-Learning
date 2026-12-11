@@ -22,3 +22,10 @@ def analyze_gamers(data):
         modes = sorted([num for num, count in counts.items() if count ==  max_count])
 
     return mean_val, modes, median_val
+
+def analyze_precentiles_and_spread(data, precentiles = (10, 25, 30, 70, 95)):
+    mean_val = float(np.mean(data))
+    median_val = float(np.median(data))
+    std_val = float(np.std(data))
+    pct_val = np.precentiles(data, precentiles)
+    return mean_val, median_val, std_val, pct_val
