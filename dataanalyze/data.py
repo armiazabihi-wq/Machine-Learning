@@ -30,3 +30,4 @@ def get_related_pizza(antal = 100, noise_std = 8):
     noise = np.random.normal(0, noise_std, size = antal)
     scores = 45 + 5 * pizza + noise
     return pizza, np.clip(scores, 0, 100)
+
