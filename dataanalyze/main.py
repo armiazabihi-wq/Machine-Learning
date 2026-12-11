@@ -45,3 +45,8 @@ mean_2, med_2, std_2, _ = analyze_percentiles_and_spread(kö_2)
 print(f"\nkö 1 mean: {mean_1:.2f}, median: {med_1:.2f}, std: {std_1:.2f}")
 print(f"\nkö 2 mean: {mean_2:.2f}, median: {median_2:.2f}, std: {std_2:.2f}")
 
+
+
+speedrun = get_spedrun_times(mean_time = 120, std_time = 15, antal = 1000)
+_, _, _, pct = analyze_percentiles_and_spread(speedrun)
+print("\nSpeedrun percentile (10, 25, 50, 75, 90): "f"{[round(float(x), 2) for x in pct]}")
