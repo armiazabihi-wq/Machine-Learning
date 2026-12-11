@@ -4,14 +4,6 @@ def create_data():
     data = np.random.uniform(0.0, 100.0, 100)
     return data
 
-def some_values():
-    data = np.random.uniform( 75, 10, 20, 30, 30, 30, 40 )
-    return data
-
-def only_fives():
-    data = np.random.uniform( 5, 5, 5, 5, 5)
-    return data
-
 def gamer_speltid(antal=100, min_timmar=0, max_timmar=25):
     data = np.random.randint(min_timmar, max_timmar + 1, size=antal)
     return data
@@ -32,3 +24,9 @@ def get_independtly_pizza(antal = 100):
     pizza = np.random.randint(0, 10, size = antal)
     scores = np.random.randint(0, 101, size = antal)
     return pizza, scores
+
+def get_related_pizza(antal = 100, noise_std = 8):
+    pizza = np.random.randint(0, 10, size = antal)
+    noise = np.random.normal(0, noise_std, size = antal)
+    scores = 45 + 5 * pizza + noise
+    return pizza, np.clip(scores, 0, 100)
