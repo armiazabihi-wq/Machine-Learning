@@ -53,12 +53,13 @@ Det blir anledningen till varför datan får fram flera typvärden samtidgt, ett
 Kö 2 hade en större standardavvikelse (std: 8.90) än kö 1 (std: 2.09). Det beror på att man i kö 2 kan tydligt se att staplarna är mer utspridda över en mycket mer bredare intervall längs med x axeln (alltså från 0 minuter och även långt uppåt) och därmed så har den lägre toppar medans i kö 1 ligger de tätt smlaade i en hög och smal grupp runt 20.
 
 16. Varför kan två attraktioner med nästan samma medelvärde upplevas olika?
-
+I kö 1 så är mean : 19.93 och i kö 2 så är mean: 19:64 och de båda har nästa samma snitt på cirka 20 minuter men skillnaden är att de "upplevs" helt olika på grund av std (spridningen). Detta beror på att i kö 1 så är vänttiden förutsägbra alltså att alla väntar runt omrking 18-21 minuter men i kö 2 så är vänttiden oförutsägbar, detta beror på att några slipper att behöva vänta i kön alls (eftersom att den är "klippt" vid 0 minuter så gör det så att medianen blir ner dragen till 12.00 medans de andra i kön får vänta lite längre).
 
 17. Vilken tid måste en spelare ungefär klara för att tillhöra de snabbaste 10 procenten? Vilken percentil använde du?
-
+Eftersom jag använde percentilen 10 så måste spelarne i genomsnitt klara av spelet på cirka 101.74 minuter (snabbare går bra). I en speedrun så är all lägre tid bättre, alltså att 10 percentil är mycket bättre än 90 percentil. Så percentilen 10 utgör då de 10% lägsta tiderrna i själva fördelningen.
 
 18. Ändra spridningen i dina speedrun-tider. Vad händer med avståndet mellan 10:e och 90:e percentilen?
+I min körning så hade jag std_time = 15 så var då avståndet mellan percentilen 10 (101.74) och percentilen 90 (139.88) runt cirka 38.14 minuter. Om jag skulle då öka spridningen alltså "std_time" blir då avstånde mycket större och när jag skulle minska den så blir då avståndet mindre. Detta beror på att interpercentilen och standardavvikelsen mäter båda enbart hur bred datan sprider sig runt mitten (runt 120 minuter) och när då "svansarna" breddas ut så dras percentilen 90 uppåt och 10 ner åt.
 
 19. Hur skiljer sig diagrammet med oberoende data från diagrammet med ett konstruerat samband?
 
