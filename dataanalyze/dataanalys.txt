@@ -31,19 +31,43 @@ Det returnera gör är att den skickar tillbaka exakta datavärdet som den har i
 
 11. Vad blev mean, median och mode före respektive efter att du lade till de extrema värdena?
 förre:
-mean (medelvärdet) värdet blev 12.25 timmar
-Medianen blev 12.50 timmar
-mode (typvärdet) blev [13] timnmar
+mean (medelvärdet) värdet blev 12.16 timmar
+Medianen blev 12.00 timmar
+mode (typvärdet) blev [5, 14] timmar.
 
 efter:
-mean blec runt cirka 15.08 timmar (någonstans runt där) eftersom timmarna ökade med +3 timmar cirka.
-medianen blev runt cirka 13.00 (ökade med 00.50 timmar)
-mode (tyvärdet) blev 13 timmar (helt oförändrat)
+mean blec runt cirka 14.94 timmar eftersom timmarna ökade med +2.78 timmar cirka.
+medianen blev runt cirka 12.00 (ökade med 00.00 timmar)
+mode (tyvärdet) blev [5, 14] timmar (helt oförändrat)
 
 12. Vilket av de tre måtten förändrades mest? Varför?
-
+Den måtten som ändrades som mest var tydligen mean (medelvärdet) eftersom att den ökade med +2.78 timmar alltså från 12.16 till 14.94 medans medianen stannade kvar på 12.00 och typvärdet på [5, 14] alltså ökning med 00.00 = oförändrat. Det som sker och varför detta händer är att medelvärdet summerar ihop alla värden som finns och sedan delar med antalet, detta tyder till då att varje enskild värdes storlek drar i snittet. Det medianen gör är att den tiitar enbart på mittpositionen i den sorterade listan och skiter i hur höga de andra 5 yttersta extremvärderna (60-80h i denna fall) är.
 
 13. Kan du beskriva en ”typisk spelare” med bara ett medelvärde? Motivera med ditt histogram.
-
+Nej, utan ett ensam medelvärde ger inte helt rättvis bild av bara en "typical spelare". Men varför och hur? Eftersom att normalspelarna är utspridda över hela själva intervallet alltså 0-25h timmar så är mitt kod ett exempel på att ingen enskild tid tar över helt, jag fick till exempel [5, 14] dock dels de 5 extremspelarna upp medelvärdet till 14.94 vilket jag fick, troots att ingen ligger i själva tomrummet mellan 25-60h. (Detta förklarar varför fördelningen blir sne med en "svans" åt höger)
 
 14. Vad händer med typvärdet om många olika speltider förekommer lika ofta?
+Det blir anledningen till varför datan får fram flera typvärden samtidgt, ett exempel är när jag själv fick [5, 14] som flest gånger, eller inget typvärde överhuvudtaget om alla värden skulle förekomma lika många gånger. Det är därför tyvärdet tappar då sitt värde som sammanfattning då den inte längre pekar ut en enda vanlig beteende.
+
+15. Vilken attraktion hade störst standardavvikelse? Hur syns det i histogrammet?
+Kö 2 hade en större standardavvikelse (std: 8.90) än kö 1 (std: 2.09). Det beror på att man i kö 2 kan tydligt se att staplarna är mer utspridda över en mycket mer bredare intervall längs med x axeln (alltså från 0 minuter och även långt uppåt) och därmed så har den lägre toppar medans i kö 1 ligger de tätt smlaade i en hög och smal grupp runt 20.
+
+16. Varför kan två attraktioner med nästan samma medelvärde upplevas olika?
+
+
+17. Vilken tid måste en spelare ungefär klara för att tillhöra de snabbaste 10 procenten? Vilken percentil använde du?
+
+
+18. Ändra spridningen i dina speedrun-tider. Vad händer med avståndet mellan 10:e och 90:e percentilen?
+
+19. Hur skiljer sig diagrammet med oberoende data från diagrammet med ett konstruerat samband?
+
+
+20. Vad händer om du ökar den slumpmässiga variationen?
+
+
+21. Visar diagrammet att pizza orsakar bättre provresultat? Varför eller varför inte?
+
+
+22. Skulle det vara rimligt att använda dina konstruerade data för att förutsäga riktiga elevers provresultat? Motivera.
+
