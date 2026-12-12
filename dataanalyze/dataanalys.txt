@@ -65,7 +65,7 @@ I min körning så hade jag std_time = 15 så var då avståndet mellan percenti
 I den första diargammet så ser man hur punkterna ligger i den oberoende diagrammet (get_independtly_pizza), alltså det så menas med det är uttsrpida överallt som en slumpmässig "moln?" med ingen riktning. Det som då sysn i den andra diagrammet är hur punkterna ligge i samband (get_related_pizza), det motsvara att ju fler pizza bitar det finns, ju mer den ökar uppåt till höger. Men varför just detta sker är på grund av att i den första funtkionen som fiins så slumpas mängden provpoäng och pizzabitar helt obereonde av varandra medans i den andra funktionen räknar ut poängen utifrån pizzabitarna med en formel (45+*pizza+noise).
 
 20. Vad händer om du ökar den slumpmässiga variationen?
-
+Om jag skulle öka noise_std i get_related pizza så skulle punkterna spridas ut mer "vertikalt" runt den tänkta bestämda formen. Detta beror på att själva sambandet blir mycket svagare och lite mer "knäckt", vilket gör då att det blir svårare att ens se utvecklingen i spridningsdiagrammet och det gäller även om grundfolmen skulle fortfarande luta uppåt.
 
 21. Visar diagrammet att pizza orsakar bättre provresultat? Varför eller varför inte?
 
