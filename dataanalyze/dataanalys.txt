@@ -68,7 +68,7 @@ I den första diargammet så ser man hur punkterna ligger i den oberoende diagra
 Om jag skulle öka noise_std i get_related pizza så skulle punkterna spridas ut mer "vertikalt" runt den tänkta bestämda formen. Detta beror på att själva sambandet blir mycket svagare och lite mer "knäckt", vilket gör då att det blir svårare att ens se utvecklingen i spridningsdiagrammet och det gäller även om grundfolmen skulle fortfarande luta uppåt.
 
 21. Visar diagrammet att pizza orsakar bättre provresultat? Varför eller varför inte?
-
+inte riktigt skulle jag säga. Det diagrammet visar är enbart korrelationen i datan inte kasualiteten. Detta beror på jag skrev sambandet med formeln (45+5*pizza+noise) i koden och att dels kan en samband i den verkliga datan bero på de de "bakomligande variablerna", till exempel att ju fler elever som råkar pluggar senare i grupp skulle nog äta pizza mer ofta eller någon skit slump.
 
 22. Skulle det vara rimligt att använda dina konstruerade data för att förutsäga riktiga elevers provresultat? Motivera.
 
