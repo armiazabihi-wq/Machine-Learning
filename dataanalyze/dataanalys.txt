@@ -62,7 +62,7 @@ Eftersom jag använde percentilen 10 så måste spelarne i genomsnitt klara av s
 I min körning så hade jag std_time = 15 så var då avståndet mellan percentilen 10 (101.74) och percentilen 90 (139.88) runt cirka 38.14 minuter. Om jag skulle då öka spridningen alltså "std_time" blir då avstånde mycket större och när jag skulle minska den så blir då avståndet mindre. Detta beror på att interpercentilen och standardavvikelsen mäter båda enbart hur bred datan sprider sig runt mitten (runt 120 minuter) och när då "svansarna" breddas ut så dras percentilen 90 uppåt och 10 ner åt.
 
 19. Hur skiljer sig diagrammet med oberoende data från diagrammet med ett konstruerat samband?
-
+I den första diargammet så ser man hur punkterna ligger i den oberoende diagrammet (get_independtly_pizza), alltså det så menas med det är uttsrpida överallt som en slumpmässig "moln?" med ingen riktning. Det som då sysn i den andra diagrammet är hur punkterna ligge i samband (get_related_pizza), det motsvara att ju fler pizza bitar det finns, ju mer den ökar uppåt till höger. Men varför just detta sker är på grund av att i den första funtkionen som fiins så slumpas mängden provpoäng och pizzabitar helt obereonde av varandra medans i den andra funktionen räknar ut poängen utifrån pizzabitarna med en formel (45+*pizza+noise).
 
 20. Vad händer om du ökar den slumpmässiga variationen?
 
